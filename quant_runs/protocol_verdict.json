@@ -1,0 +1,111 @@
+{
+  "schema": "deployment-fidelity-verdict/1.0",
+  "report": "quant_runs/protocol_demo.json",
+  "rules": [
+    {
+      "rule": 1,
+      "name": "fidelity-admission",
+      "status": "quote-with-provenance",
+      "inputs_missing": [],
+      "details": {
+        "rho": 0.01017738370451997,
+        "rho_centered": 0.010177379137102496,
+        "kappa": 0.9998546710086745,
+        "decimals": 4,
+        "sharp_tau": 0.009998421727471724,
+        "quantizer_mismatch": false
+      }
+    },
+    {
+      "rule": 2,
+      "name": "cosine-ranking",
+      "status": "do-not-rank",
+      "inputs_missing": [],
+      "details": {
+        "n": 3,
+        "spearman": -0.5,
+        "bootstrap_ci": [
+          -1.0,
+          1.0
+        ],
+        "note": "cosine higher should pair with task MAE lower"
+      }
+    },
+    {
+      "rule": 3,
+      "name": "projection-decision",
+      "status": "use-stochastic",
+      "inputs_missing": [],
+      "details": {
+        "master_free_required": true,
+        "contrasts": {
+          "stochastic-minus-nearest": {
+            "n": 8,
+            "df": 7,
+            "mean": -0.018305750000000003,
+            "sd": 0.0012698319067611147,
+            "se": 0.00044895337611891394,
+            "lo": -0.019367356041005243,
+            "hi": -0.017244143958994762,
+            "positive": 0,
+            "p_t": 1.3912143422150574e-09,
+            "p_tost": 1.3160674981787574e-09,
+            "mde80": 0.0014638815749225345
+          }
+        }
+      }
+    },
+    {
+      "rule": 4,
+      "name": "ordering-claim",
+      "status": "no-effect-at-margin-detected",
+      "inputs_missing": [],
+      "details": {
+        "margin": 0.0016,
+        "prespecified": true,
+        "provenance": "preregistration_freeze.md, SHA-256 in manifest.json",
+        "paired": {
+          "n": 8,
+          "df": 7,
+          "mean": 2.8874999999999387e-05,
+          "sd": 0.0003324521179272064,
+          "se": 0.00011753957350307871,
+          "lo": -0.00024906192602725316,
+          "hi": 0.00030681192602725194,
+          "positive": 5,
+          "p_t": 0.8129911072545244,
+          "p_tost": 1.5367881600088793e-06,
+          "mde80": 0.0003832558682660077
+        }
+      }
+    },
+    {
+      "rule": 5,
+      "name": "bitwidth-ranking",
+      "status": "rankable",
+      "inputs_missing": [],
+      "details": {
+        "low": 4,
+        "high": 8,
+        "paired": {
+          "n": 8,
+          "df": 7,
+          "mean": 0.08523662500000001,
+          "sd": 0.03650734429805089,
+          "se": 0.01290729535813191,
+          "lo": 0.054715721373690324,
+          "hi": 0.1157575286263097,
+          "positive": 8,
+          "p_t": 0.0003032462871123827
+        },
+        "median_diff": 0.09798499999999999,
+        "median_bootstrap_ci": [
+          0.03550600000000001,
+          0.11707300000000001
+        ],
+        "note": "diff = mae_low - mae_high; positive means low bit worse",
+        "axis": "bit-width; not the 4-bit ordering axis"
+      }
+    }
+  ]
+}

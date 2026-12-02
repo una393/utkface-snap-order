@@ -1,0 +1,349 @@
+{
+  "schema": "deployment-fidelity-report/1.0",
+  "quantizers": {
+    "training": {
+      "operator": "per-output-channel symmetric",
+      "bits": 8,
+      "rounding": "rtn"
+    },
+    "deployment": {
+      "operator": "per-output-channel symmetric",
+      "bits": 8,
+      "rounding": "rtn"
+    }
+  },
+  "fidelity": {
+    "rho": 0.01017738370451997,
+    "rho_centered": 0.010177379137102496,
+    "kappa": 0.9998546710086745,
+    "decimals": 4,
+    "n": 200,
+    "noise_floor": 0.0,
+    "noise_floor_provenance": "weight-space metric; deterministic given the checkpoint, so the sampling floor is zero"
+  },
+  "per_node": [
+    {
+      "head": "relu_qat",
+      "cosine": 0.99701,
+      "task_mae": 0.0794
+    },
+    {
+      "head": "gelu",
+      "cosine": 0.990574,
+      "task_mae": 0.0793
+    },
+    {
+      "head": "bilinear_glu",
+      "cosine": 0.983052,
+      "task_mae": 0.0803
+    }
+  ],
+  "paired_runs": [
+    {
+      "seed": 0,
+      "arm": "off",
+      "mae": 0.054271
+    },
+    {
+      "seed": 0,
+      "arm": "N1",
+      "mae": 0.07411
+    },
+    {
+      "seed": 0,
+      "arm": "N20",
+      "mae": 0.059096
+    },
+    {
+      "seed": 1,
+      "arm": "off",
+      "mae": 0.05417
+    },
+    {
+      "seed": 1,
+      "arm": "N1",
+      "mae": 0.073696
+    },
+    {
+      "seed": 1,
+      "arm": "N20",
+      "mae": 0.058857
+    },
+    {
+      "seed": 2,
+      "arm": "off",
+      "mae": 0.056189
+    },
+    {
+      "seed": 2,
+      "arm": "N1",
+      "mae": 0.072886
+    },
+    {
+      "seed": 2,
+      "arm": "N20",
+      "mae": 0.060533
+    },
+    {
+      "seed": 3,
+      "arm": "off",
+      "mae": 0.054296
+    },
+    {
+      "seed": 3,
+      "arm": "N1",
+      "mae": 0.072055
+    },
+    {
+      "seed": 3,
+      "arm": "N20",
+      "mae": 0.057971
+    },
+    {
+      "seed": 4,
+      "arm": "off",
+      "mae": 0.054849
+    },
+    {
+      "seed": 4,
+      "arm": "N1",
+      "mae": 0.073206
+    },
+    {
+      "seed": 4,
+      "arm": "N20",
+      "mae": 0.061078
+    },
+    {
+      "seed": 5,
+      "arm": "off",
+      "mae": 0.053433
+    },
+    {
+      "seed": 5,
+      "arm": "N1",
+      "mae": 0.071326
+    },
+    {
+      "seed": 5,
+      "arm": "N20",
+      "mae": 0.059018
+    },
+    {
+      "seed": 6,
+      "arm": "off",
+      "mae": 0.055031
+    },
+    {
+      "seed": 6,
+      "arm": "N1",
+      "mae": 0.074825
+    },
+    {
+      "seed": 6,
+      "arm": "N20",
+      "mae": 0.059421
+    },
+    {
+      "seed": 7,
+      "arm": "off",
+      "mae": 0.055815
+    },
+    {
+      "seed": 7,
+      "arm": "N1",
+      "mae": 0.073602
+    },
+    {
+      "seed": 7,
+      "arm": "N20",
+      "mae": 0.059861
+    },
+    {
+      "seed": 0,
+      "arm": "nearest",
+      "mae": 0.074106
+    },
+    {
+      "seed": 0,
+      "arm": "stochastic",
+      "mae": 0.055376
+    },
+    {
+      "seed": 0,
+      "arm": "error_feedback",
+      "mae": 0.055474
+    },
+    {
+      "seed": 1,
+      "arm": "nearest",
+      "mae": 0.073695
+    },
+    {
+      "seed": 1,
+      "arm": "stochastic",
+      "mae": 0.054516
+    },
+    {
+      "seed": 1,
+      "arm": "error_feedback",
+      "mae": 0.054064
+    },
+    {
+      "seed": 2,
+      "arm": "nearest",
+      "mae": 0.072899
+    },
+    {
+      "seed": 2,
+      "arm": "stochastic",
+      "mae": 0.056143
+    },
+    {
+      "seed": 2,
+      "arm": "error_feedback",
+      "mae": 0.055197
+    },
+    {
+      "seed": 3,
+      "arm": "nearest",
+      "mae": 0.072052
+    },
+    {
+      "seed": 3,
+      "arm": "stochastic",
+      "mae": 0.055266
+    },
+    {
+      "seed": 3,
+      "arm": "error_feedback",
+      "mae": 0.054441
+    },
+    {
+      "seed": 4,
+      "arm": "nearest",
+      "mae": 0.073202
+    },
+    {
+      "seed": 4,
+      "arm": "stochastic",
+      "mae": 0.055009
+    },
+    {
+      "seed": 4,
+      "arm": "error_feedback",
+      "mae": 0.055392
+    },
+    {
+      "seed": 5,
+      "arm": "nearest",
+      "mae": 0.071329
+    },
+    {
+      "seed": 5,
+      "arm": "stochastic",
+      "mae": 0.053154
+    },
+    {
+      "seed": 5,
+      "arm": "error_feedback",
+      "mae": 0.053838
+    },
+    {
+      "seed": 6,
+      "arm": "nearest",
+      "mae": 0.074825
+    },
+    {
+      "seed": 6,
+      "arm": "stochastic",
+      "mae": 0.054175
+    },
+    {
+      "seed": 6,
+      "arm": "error_feedback",
+      "mae": 0.055196
+    },
+    {
+      "seed": 7,
+      "arm": "nearest",
+      "mae": 0.073597
+    },
+    {
+      "seed": 7,
+      "arm": "stochastic",
+      "mae": 0.05562
+    },
+    {
+      "seed": 7,
+      "arm": "error_feedback",
+      "mae": 0.055668
+    }
+  ],
+  "arms": {
+    "reference": "off",
+    "master_free_required": true,
+    "equivalence_margin": 0.0016
+  },
+  "ordering": {
+    "diffs": [
+      0.0006549999999999959,
+      5.200000000000343e-05,
+      -0.00046500000000000014,
+      0.00010899999999999799,
+      -0.0002500000000000002,
+      -0.00013400000000000217,
+      8.099999999999774e-05,
+      0.0001830000000000026
+    ],
+    "margin": 0.0016,
+    "margin_prespecified": true,
+    "provenance": "preregistration_freeze.md, SHA-256 in manifest.json"
+  },
+  "bitwidth": {
+    "low": 4,
+    "high": 8,
+    "per_seed": [
+      {
+        "seed": 0,
+        "mae_low": 0.086812,
+        "mae_high": 0.057215
+      },
+      {
+        "seed": 1,
+        "mae_low": 0.092799,
+        "mae_high": 0.057293
+      },
+      {
+        "seed": 2,
+        "mae_low": 0.1485,
+        "mae_high": 0.059886
+      },
+      {
+        "seed": 3,
+        "mae_low": 0.128173,
+        "mae_high": 0.057208
+      },
+      {
+        "seed": 4,
+        "mae_low": 0.166622,
+        "mae_high": 0.059266
+      },
+      {
+        "seed": 5,
+        "mae_low": 0.175548,
+        "mae_high": 0.058475
+      },
+      {
+        "seed": 6,
+        "mae_low": 0.168136,
+        "mae_high": 0.058869
+      },
+      {
+        "seed": 7,
+        "mae_low": 0.182379,
+        "mae_high": 0.058864
+      }
+    ]
+  }
+}

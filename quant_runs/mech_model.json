@@ -1,0 +1,63 @@
+{
+ "cost_ratio_1_to_20": 4.046,
+ "definition": "kick_over_drift = 1 - mean(eaten_global) = mean(s/u); proj_coef = mean(proj_global)",
+ "kick_ratio_1_to_20": 0.92,
+ "per_interval": {
+  "1": {
+   "below_half": 0.9999,
+   "cost": 0.018687,
+   "cost_per_projection": 2.976e-06,
+   "cost_seeds": 3,
+   "events": 6280,
+   "events_per_second_basis": 1.0,
+   "gap": 1.0,
+   "kick_over_drift": 1.0665,
+   "pred_erasure": 0.018687,
+   "pred_frequency": 0.018687,
+   "proj_coef": -0.9906,
+   "ratio_erasure": 1.0,
+   "ratio_frequency": 1.0,
+   "runs": 3,
+   "u_over_delta_mean": 2.325,
+   "u_over_delta_median": 1.839
+  },
+  "20": {
+   "below_half": 0.96556,
+   "cost": 0.004619,
+   "cost_per_projection": 1.443e-05,
+   "cost_seeds": 3,
+   "events": 320,
+   "events_per_second_basis": 0.051,
+   "gap": 19.58,
+   "kick_over_drift": 0.9853,
+   "pred_erasure": 0.000863,
+   "pred_frequency": 0.000934,
+   "proj_coef": -0.7882,
+   "ratio_erasure": 0.19,
+   "ratio_frequency": 0.2,
+   "runs": 3,
+   "u_over_delta_mean": 24.394,
+   "u_over_delta_median": 19.861
+  },
+  "5": {
+   "below_half": 0.99554,
+   "cost": 0.010978,
+   "cost_per_projection": 8.713e-06,
+   "cost_seeds": 1,
+   "events": 1260,
+   "events_per_second_basis": 0.2006,
+   "gap": 4.98,
+   "kick_over_drift": 1.0351,
+   "pred_erasure": 0.003627,
+   "pred_frequency": 0.003737,
+   "proj_coef": -0.9418,
+   "ratio_erasure": 0.33,
+   "ratio_frequency": 0.34,
+   "runs": 3,
+   "u_over_delta_mean": 9.356,
+   "u_over_delta_median": 7.796
+  }
+ },
+ "projection_ratio_1_to_20": 19.62,
+ "source": "results_mech3/*/mech.jsonl, costs from quant_runs/heldout_eval_v3.csv (heldout_1556, mae_fp32)"
+}

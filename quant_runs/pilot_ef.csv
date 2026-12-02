@@ -1,0 +1,5 @@
+arm,epochs,seed,run,mae_fp32,mae_8
+nearest,5,0,utk-relu_qat-none-s0-1794882269,0.087808,0.087812
+off,5,0,utk-relu_qat-none-s0-1794882544,0.058313,0.058420
+sr,5,0,utk-relu_qat-none-s0-1794882764,0.058487,0.058481
+ef,5,0,utk-relu_qat-none-s0-1794883049,0.059776,0.059773
